@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Chrome (Localhost)",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost/Bohale%20Rubberworx%20Website%2025%20sde/index.php",
+            "webRoot": "C:/xampp/htdocs/Bohale Rubberworx Website 2025 sde"
+        },
+        {
+            "name": "Attach to Chrome",
+            "type": "chrome",
+            "request": "attach",
+            "port": 9222,
+            "webRoot": "C:/xampp/htdocs/Bohale Rubberworx Website 2025 sde"
+        },
+        {
+            "name": "Launch Edge (Localhost)",
+            "type": "msedge",
+            "request": "launch",
+            "url": "http://localhost/Bohale%20Rubberworx%20Website%2025%20sde/index.php",
+            "webRoot": "C:/xampp/htdocs/Bohale Rubberworx Website 2025 sde"
+        },
+        {
+            "name": "Attach to Edge",
+            "type": "msedge",
+            "request": "attach",
+            "port": 9222,
+            "webRoot": "C:/xampp/htdocs/Bohale Rubberworx Website 2025 sde"
+        }
+    ]
+}
